@@ -49,7 +49,7 @@
                 "open_issues": 74,
                 "owner": "ant-design",
                 "repo": "ant-design-landing",
-                "stars": 6541,
+                "stars": 6542,
                 "topics": [
                   "design",
                   "editor",
@@ -141,7 +141,7 @@
                 "open_issues": 24,
                 "owner": "jglovier",
                 "repo": "resume-template",
-                "stars": 1975,
+                "stars": 1974,
                 "topics": [
                   "css",
                   "html",
@@ -169,7 +169,7 @@
                 "open_issues": 43,
                 "owner": "Blazity",
                 "repo": "next-saas-starter",
-                "stars": 1705,
+                "stars": 1707,
                 "topics": [
                   "hacktoberfest",
                   "jamstack",
@@ -445,7 +445,7 @@
                 "open_issues": 9,
                 "owner": "cssninjaStudio",
                 "repo": "fresh",
-                "stars": 671,
+                "stars": 670,
                 "topics": [
                   "alpinejs",
                   "astro",
@@ -1510,7 +1510,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:08:34.762Z",
+    "last_updated": "2026-11-28T21:05:30.359Z",
     "original_repository_info": {
       "archived": false,
       "description": "A series of beautiful and practical landing page templates",
