@@ -21,7 +21,7 @@
                 "open_issues": 33,
                 "owner": "gitname",
                 "repo": "react-gh-pages",
-                "stars": 6951,
+                "stars": 6952,
                 "topics": [
                   "create-react-app",
                   "deployment",
@@ -49,7 +49,7 @@
                 "open_issues": 74,
                 "owner": "ant-design",
                 "repo": "ant-design-landing",
-                "stars": 6543,
+                "stars": 6544,
                 "topics": [
                   "design",
                   "editor",
@@ -165,11 +165,11 @@
                 "id": 402884762,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T20:06:43Z",
+                "last_commit": "2026-11-30T16:14:49Z",
                 "open_issues": 43,
                 "owner": "Blazity",
                 "repo": "next-saas-starter",
-                "stars": 1707,
+                "stars": 1705,
                 "topics": [
                   "hacktoberfest",
                   "jamstack",
@@ -248,7 +248,7 @@
                 "open_issues": 19,
                 "owner": "tailwindtoolbox",
                 "repo": "Landing-Page",
-                "stars": 1452,
+                "stars": 1451,
                 "topics": [
                   "html",
                   "landing-page",
@@ -474,7 +474,7 @@
                 "open_issues": 0,
                 "owner": "Esri",
                 "repo": "esri.github.io",
-                "stars": 635,
+                "stars": 636,
                 "topics": [
                   "css",
                   "github",
@@ -1168,7 +1168,7 @@
                 "id": 33806754,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-11-26T18:02:37Z",
+                "last_commit": "2026-11-30T14:52:36Z",
                 "open_issues": 11,
                 "owner": "brikis98",
                 "repo": "yevgeniy-brikman-homepage",
@@ -1510,7 +1510,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:22:22.873Z",
+    "last_updated": "2026-12-01T03:58:01.968Z",
     "original_repository_info": {
       "archived": false,
       "description": "A series of beautiful and practical landing page templates",
@@ -1522,7 +1522,7 @@
       "open_issues": 7,
       "owner": "nordicgiant2",
       "repo": "awesome-landing-page",
-      "stars": 3828,
+      "stars": 3829,
       "topics": []
     },
     "original_repository_sha": "d98ff2a3e26e99004baf3e035d970c4c4ac3f191",
