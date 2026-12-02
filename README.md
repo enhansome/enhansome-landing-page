@@ -1,6 +1,6 @@
 # Awesome Landing Page with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,566 | 🐛 102 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,270 | 🐛 102 | 📅 2026-09-02
 
 ## 🚀 A series of beautiful and practical landing page templates
 
@@ -10,11 +10,11 @@ If you want to submit your page, please fork this project and submit a PR.
 
 ### Open source project
 
-* <https://github.com/gitname/react-gh-pages> ⭐ 6,952 | 🐛 33 | 🌐 TypeScript | 📅 2024-12-10
+* <https://github.com/gitname/react-gh-pages> ⭐ 6,953 | 🐛 33 | 🌐 TypeScript | 📅 2024-12-10
 
-* <https://github.com/ant-design/ant-design-landing> ⭐ 6,544 | 🐛 74 | 🌐 JavaScript | 📅 2024-08-05
+* <https://github.com/ant-design/ant-design-landing> ⭐ 6,545 | 🐛 74 | 🌐 JavaScript | 📅 2024-08-05
 
-* <https://github.com/sproogen/modern-resume-theme> ⭐ 2,311 | 🐛 11 | 🌐 HTML | 📅 2024-06-15
+* <https://github.com/sproogen/modern-resume-theme> ⭐ 2,310 | 🐛 11 | 🌐 HTML | 📅 2024-06-15
 
 * <https://github.com/carlsednaoui/ouibounce> ⭐ 2,294 | 🐛 45 | 🌐 JavaScript | 📅 2017-05-14
 
@@ -36,7 +36,7 @@ If you want to submit your page, please fork this project and submit a PR.
 
 * <https://github.com/sandoche/Mobile-app-landingpage-template> ⭐ 939 | 🐛 16 | 🌐 HTML | 📅 2024-01-17
 
-* <https://github.com/nordicgiant2/react-nice-resume> ⭐ 683 | 🐛 19 | 🌐 JavaScript | 📅 2024-06-16
+* <https://github.com/nordicgiant2/react-nice-resume> ⭐ 682 | 🐛 19 | 🌐 JavaScript | 📅 2024-06-16
 
 * <https://github.com/cssninjaStudio/fresh> ⭐ 670 | 🐛 9 | 🌐 SCSS | 📅 2026-09-30
 
@@ -68,7 +68,7 @@ If you want to submit your page, please fork this project and submit a PR.
 
 * <https://github.com/ITRav4/PlexRedirect> ⭐ 233 | 🐛 5 | 🌐 HTML | 📅 2017-01-23
 
-* <https://github.com/singhkshitij/My-Landing-Page> ⭐ 208 | 🐛 23 | 🌐 JavaScript | 📅 2024-02-18
+* <https://github.com/singhkshitij/My-Landing-Page> ⭐ 207 | 🐛 23 | 🌐 JavaScript | 📅 2024-02-18
 
 * <https://github.com/xriley/AppKit-Landing-Theme> ⭐ 196 | 🐛 2 | 🌐 JavaScript | 📅 2024-09-17
 
@@ -264,4 +264,4 @@ This work is licensed under a [Creative Commons Attribution 4.0 International Li
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
